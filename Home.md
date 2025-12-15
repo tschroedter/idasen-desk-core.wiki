@@ -5,20 +5,20 @@ Welcome to the comprehensive documentation for the **Idasen Desk Core** library 
 ## 📚 Documentation Overview
 
 ### Getting Started
-- **[Getting Started](Getting-Started.md)** - Quick start guide for using the library
-- **[Installation](Getting-Started.md#installation)** - How to install and set up the library
-- **[Prerequisites](Getting-Started.md#prerequisites)** - System requirements and dependencies
+- **[Getting Started](Getting-Started)** - Quick start guide for using the library
+- **[Installation](Getting-Started#installation)** - How to install and set up the library
+- **[Prerequisites](Getting-Started#prerequisites)** - System requirements and dependencies
 
 ### Development
-- **[Development Guide](Development-Guide.md)** - Complete guide for developing with and contributing to the project
-- **[Architecture and Design](Architecture-and-Design.md)** - Understanding the project architecture
-- **[Testing Guide](Testing-Guide.md)** - How to write and run tests
-- **[Contributing](Contributing.md)** - Guidelines for contributing to the project
+- **[Development Guide](Development-Guide)** - Complete guide for developing with and contributing to the project
+- **[Architecture and Design](Architecture-and-Design)** - Understanding the project architecture
+- **[Testing Guide](Testing-Guide)** - How to write and run tests
+- **[Contributing](Contributing)** - Guidelines for contributing to the project
 
 ### Reference
-- **[API Reference](API-Reference.md)** - Detailed API documentation
-- **[CI/CD Workflows](CI-CD-Workflows.md)** - Information about automated workflows
-- **[Troubleshooting](Troubleshooting.md)** - Common issues and solutions
+- **[API Reference](API-Reference)** - Detailed API documentation
+- **[CI/CD Workflows](CI-CD-Workflows)** - Information about automated workflows
+- **[Troubleshooting](Troubleshooting)** - Common issues and solutions
 
 ## 🚀 About the Project
 
@@ -63,7 +63,7 @@ Install-Package Idasen.Desk.Core
 
 - **Issues**: Report bugs and request features on [GitHub Issues](https://github.com/tschroedter/idasen-desk-core/issues)
 - **Discussions**: Ask questions and share ideas in [GitHub Discussions](https://github.com/tschroedter/idasen-desk-core/discussions)
-- **Contributing**: See our [Contributing Guide](Contributing.md)
+- **Contributing**: See our [Contributing Guide](Contributing)
 
 ## 📄 License
 
