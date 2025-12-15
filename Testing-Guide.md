@@ -663,8 +663,8 @@ public class MyTests
 
 - [xUnit Documentation](https://xunit.net/)
 - [NSubstitute Documentation](https://nsubstitute.github.io/)
-- [Development Guide](Development-Guide.md)
-- [Contributing Guide](Contributing.md)
+- [Development Guide](Development-Guide)
+- [Contributing Guide](Contributing)
 
 ---
 

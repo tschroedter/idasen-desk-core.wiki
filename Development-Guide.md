@@ -541,10 +541,10 @@ Before submitting a PR:
 
 ## Additional Resources
 
-- [Architecture and Design](Architecture-and-Design.md)
-- [Testing Guide](Testing-Guide.md)
-- [API Reference](API-Reference.md)
-- [Contributing Guide](Contributing.md)
+- [Architecture and Design](Architecture-and-Design)
+- [Testing Guide](Testing-Guide)
+- [API Reference](API-Reference)
+- [Contributing Guide](Contributing)
 
 ---
 

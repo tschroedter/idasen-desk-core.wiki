@@ -188,10 +188,10 @@ dotnet run
 
 Now that you have the library installed and working:
 
-1. **Explore the [API Reference](API-Reference.md)** to learn about available classes and methods
-2. **Read the [Architecture Guide](Architecture-and-Design.md)** to understand how the library works
-3. **Check out the [Development Guide](Development-Guide.md)** if you want to contribute
-4. **See [Troubleshooting](Troubleshooting.md)** if you encounter any issues
+1. **Explore the [API Reference](API-Reference)** to learn about available classes and methods
+2. **Read the [Architecture Guide](Architecture-and-Design)** to understand how the library works
+3. **Check out the [Development Guide](Development-Guide)** if you want to contribute
+4. **See [Troubleshooting](Troubleshooting)** if you encounter any issues
 
 ## Common First-Time Issues
 
@@ -209,10 +209,10 @@ Now that you have the library installed and working:
 
 ## Additional Resources
 
-- [API Reference](API-Reference.md) - Detailed API documentation
-- [Architecture and Design](Architecture-and-Design.md) - Understanding the codebase
-- [Contributing Guide](Contributing.md) - How to contribute
-- [Troubleshooting](Troubleshooting.md) - Common problems and solutions
+- [API Reference](API-Reference) - Detailed API documentation
+- [Architecture and Design](Architecture-and-Design) - Understanding the codebase
+- [Contributing Guide](Contributing) - How to contribute
+- [Troubleshooting](Troubleshooting) - Common problems and solutions
 
 ---
 

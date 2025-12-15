@@ -105,7 +105,7 @@ on:
 - Pull requests to main
 - Provides PR decoration with analysis results
 
-**Setup**: See [SonarCloud Setup Guide](https://github.com/tschroedter/idasen-desk-core/blob/main/.github/SONARCLOUD_SETUP.md)
+**Setup**: See [SonarCloud Setup Guide](https://github.com/tschroedter/idasen-desk-core/blob/main/.github/SONARCLOUD_SETUP)
 
 ### 4. PR Validation (pr-validation.yml)
 
@@ -458,7 +458,7 @@ jobs:
 - [GitHub Actions Documentation](https://docs.github.com/en/actions)
 - [.NET in GitHub Actions](https://docs.github.com/en/actions/guides/building-and-testing-net)
 - [SonarCloud Documentation](https://docs.sonarcloud.io/)
-- [Development Guide](Development-Guide.md)
+- [Development Guide](Development-Guide)
 
 ---
 

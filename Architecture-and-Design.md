@@ -389,4 +389,4 @@ The library can be extended in several ways:
 
 ---
 
-For more information on specific components, see the [API Reference](API-Reference.md).
+For more information on specific components, see the [API Reference](API-Reference).

@@ -564,4 +564,4 @@ var minHeight = config.GetValue<ushort>("Desk:MinHeight");
 
 ---
 
-For more examples and use cases, see the [Getting Started Guide](Getting-Started.md) and the [ConsoleApp example](https://github.com/tschroedter/idasen-desk-core/tree/main/src/Idasen.ConsoleApp).
+For more examples and use cases, see the [Getting Started Guide](Getting-Started) and the [ConsoleApp example](https://github.com/tschroedter/idasen-desk-core/tree/main/src/Idasen.ConsoleApp).

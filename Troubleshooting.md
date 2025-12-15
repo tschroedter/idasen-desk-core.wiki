@@ -627,10 +627,10 @@ Include:
 
 ## Additional Resources
 
-- [Getting Started Guide](Getting-Started.md)
-- [Development Guide](Development-Guide.md)
-- [API Reference](API-Reference.md)
-- [Testing Guide](Testing-Guide.md)
+- [Getting Started Guide](Getting-Started)
+- [Development Guide](Development-Guide)
+- [API Reference](API-Reference)
+- [Testing Guide](Testing-Guide)
 
 ---
 

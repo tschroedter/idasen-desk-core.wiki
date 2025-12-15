@@ -5,19 +5,19 @@ This directory contains comprehensive documentation for the Idasen Desk Core lib
 ## 📖 Wiki Pages
 
 ### Getting Started
-- **[Home](Home.md)** - Main wiki landing page with overview
-- **[Getting Started](Getting-Started.md)** - Installation, setup, and quick start guide
+- **[Home](Home)** - Main wiki landing page with overview
+- **[Getting Started](Getting-Started)** - Installation, setup, and quick start guide
 
 ### Development
-- **[Development Guide](Development-Guide.md)** - Complete development environment setup and workflow
-- **[Architecture and Design](Architecture-and-Design.md)** - System architecture and design patterns
-- **[Testing Guide](Testing-Guide.md)** - Comprehensive testing documentation
-- **[Contributing](Contributing.md)** - Guidelines for contributing to the project
+- **[Development Guide](Development-Guide)** - Complete development environment setup and workflow
+- **[Architecture and Design](Architecture-and-Design)** - System architecture and design patterns
+- **[Testing Guide](Testing-Guide)** - Comprehensive testing documentation
+- **[Contributing](Contributing)** - Guidelines for contributing to the project
 
 ### Reference
-- **[API Reference](API-Reference.md)** - Detailed API documentation with examples
-- **[CI/CD Workflows](CI-CD-Workflows.md)** - Information about automated workflows
-- **[Troubleshooting](Troubleshooting.md)** - Common issues and solutions
+- **[API Reference](API-Reference)** - Detailed API documentation with examples
+- **[CI/CD Workflows](CI-CD-Workflows)** - Information about automated workflows
+- **[Troubleshooting](Troubleshooting)** - Common issues and solutions
 
 ## 🚀 Quick Links
 
@@ -29,18 +29,18 @@ This directory contains comprehensive documentation for the Idasen Desk Core lib
 ## 📋 Using This Wiki
 
 ### For New Users
-1. Start with [Home](Home.md) for an overview
-2. Follow [Getting Started](Getting-Started.md) to install and run
-3. Check [API Reference](API-Reference.md) for usage examples
+1. Start with [Home](Home) for an overview
+2. Follow [Getting Started](Getting-Started) to install and run
+3. Check [API Reference](API-Reference) for usage examples
 
 ### For Contributors
-1. Read [Contributing](Contributing.md) for guidelines
-2. Set up your environment with [Development Guide](Development-Guide.md)
-3. Learn about testing in [Testing Guide](Testing-Guide.md)
+1. Read [Contributing](Contributing) for guidelines
+2. Set up your environment with [Development Guide](Development-Guide)
+3. Learn about testing in [Testing Guide](Testing-Guide)
 
 ### For Troubleshooting
-1. Check [Troubleshooting](Troubleshooting.md) for common issues
-2. Review [CI/CD Workflows](CI-CD-Workflows.md) for build problems
+1. Check [Troubleshooting](Troubleshooting) for common issues
+2. Review [CI/CD Workflows](CI-CD-Workflows) for build problems
 3. Open an issue if you can't find a solution
 
 ## 🔄 GitHub Wiki Setup
@@ -103,7 +103,7 @@ Documentation improvements are welcome! To contribute:
 3. Update or add documentation files
 4. Submit a pull request
 
-See [Contributing Guide](Contributing.md) for details.
+See [Contributing Guide](Contributing) for details.
 
 ## 📄 License
 
